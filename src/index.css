@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --studio-bg: #f6f7f9;
+    --studio-surface: #ffffff;
+    --studio-border: #e2e6ee;
+    --studio-ink: #11151c;
+    --studio-muted: #5a6474;
+    --studio-accent: #0f8e98;
+    --studio-accent-strong: #0c757d;
+  }
+
+  html,
+  body {
+    background-color: var(--studio-bg);
+    color: var(--studio-ink);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  code,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+input[type="range"] {
+  accent-color: #0f8e98;
+}

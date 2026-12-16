@@ -1,0 +1,6 @@
+{
+  "name": "oriwoodkid — Bombardıman Böceği Animasyon Stüdyosu",
+  "description": "oriwoodkid kanalı için 9:16 2D çöp adam animasyonu, prosedürel ses ve tarayıcı içi MP4 dışa aktarım stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
